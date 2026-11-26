@@ -1,0 +1,5 @@
+model,auc_mean,auc_sd_across_repeats,brier_mean,repeats
+Base rate only,0.495,0.0,0.218,10
+"Logistic, 2 features (EF + creatinine)",0.754,0.003,0.181,10
+"Logistic, all 11 features",0.762,0.012,0.177,10
+"Gradient boosting, all 11 features",0.78,0.009,0.171,5

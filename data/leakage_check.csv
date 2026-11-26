@@ -1,0 +1,2 @@
+model,auc_mean
+"Logistic with follow-up time (leaky, do not use)",0.868

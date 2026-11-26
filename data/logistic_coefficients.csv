@@ -1,0 +1,12 @@
+feature,std_coef,odds_ratio_per_sd
+ejection_fraction,-0.701,0.5
+serum_sodium,-0.238,0.79
+sex,-0.144,0.87
+platelets,-0.059,0.94
+smoking,0.037,1.04
+diabetes,0.057,1.06
+anaemia,0.172,1.19
+high_blood_pressure,0.176,1.19
+creatinine_phosphokinase,0.235,1.27
+age,0.569,1.77
+serum_creatinine,0.588,1.8
